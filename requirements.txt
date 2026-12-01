@@ -17,7 +17,7 @@ dill==0.3.6
 exceptiongroup==1.0.2
 fastprogress==1.0.3
 filelock==4.2.1
-fonttools==4.43.0
+fonttools==4.60.2
 globus-sdk==3.14.0
 GPUtil==1.4.0
 h5py==3.8.0
