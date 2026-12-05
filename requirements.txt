@@ -43,7 +43,7 @@ pycparser==2.21
 PyJWT==2.15.0
 pymanopt==0.2.5
 pymc3==3.11.5
-PyNaCl==1.5.0
+PyNaCl==1.6.2
 pyOpenSSL==23.1.1
 pyparsing==3.0.9
 pytest==7.2.0
